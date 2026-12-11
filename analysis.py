@@ -34,6 +34,7 @@ TABLES = {
     "P_GHB": ["SEQN", "LBXGH"],
     "P_BIOPRO": ["SEQN", "LBXSCR"],
     "P_HIQ": ["SEQN", "HIQ032B", "HIQ260"],
+    "P_HUQ": ["SEQN", "HUQ071"],
     "P_LUX": ["SEQN", "LUAXSTAT", "LUXSMED", "LUXCAPM"],
     "P_RXQ_RX": ["SEQN", "RXDUSE", "RXDCOUNT", "RXDDRUG"],
 }
