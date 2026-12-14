@@ -1,6 +1,6 @@
-# Medicare GLP-1 Bridge: NHANES analysis
+# Medicare GLP-1 Bridge: NHANES and KNHANES analyses
 
-One-script analysis for the revised manuscript using NHANES 2017–March 2020.
+Reproducible analysis for the revised manuscript using NHANES 2017–March 2020. The `knhanes/` directory contains the harmonized 2017–2019 KNHANES external-validation analysis; see `knhanes/README.md` for data placement and run instructions.
 
 ## Run
 
