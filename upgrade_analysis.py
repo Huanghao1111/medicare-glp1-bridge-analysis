@@ -192,10 +192,10 @@ def run(data_dir, out_dir, download=False):
             values[prefix + "identified_millions"] = identified / M
             values[prefix + "assessments_per_identified"] = assessments / identified
         for measure in ["assessments_millions", "assessments_per_1000", "assessments_per_identified"]:
-            values[f"HbA1c_first_minus_BP_first|{measure}"] = values[f"HbA1c_then_BP|{measure}"] - values[f"BP_then_BP|{measure}"]
+            values[f"HbA1c_first_minus_BP_first|{measure}"] = values[f"HbA1c_then_BP|{measure}"] - values[f"BP_then_HbA1c|{measure}"]
         return values
 
-    results = jackknife(full, order_stat)
+    results = jackknife(full, order_stat, df)
     comparison = pd.DataFrame([
         {"order_or_contrast": key.split("|", 1)[0], "measure": key.split("|", 1)[1], **row}
         for key, row in results.items()
